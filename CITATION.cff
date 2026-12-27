@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "SparkRay.jl: Official Julia SDK for the SparkRay Multimodal AI API"
+message: "If you use SparkRay.jl in your research or engineering software, please cite it using this metadata."
+type: software
+authors:
+  - name: "SparkRay Engineering"
+    website: "https://sparkray.ai"
+repository-code: "https://github.com/sparkray-ai/SparkRay.jl"
+url: "https://sparkray.ai/docs"
+abstract: >-
+  Official Julia client library for the SparkRay unified multimodal AI API
+  supporting chat completions, image, video, and audio task generation with
+  direct USD pay-as-you-go metering and exact BigInt nano-dollar spend guards.
+keywords:
+  - julia
+  - multimodal-ai
+  - openai-compatible
+  - api-client
+  - sdk
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-27"
