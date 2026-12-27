@@ -7,8 +7,10 @@ using SparkRay
 function with_mock_server(f::Function, handler::Function)
     sock = Sockets.listen(Sockets.localhost, 0)
     _, port = Sockets.getsockname(sock)
-    server = HTTP.serve!(handler, Sockets.localhost, port; server = sock)
-    base_url = "http://127.0.0.1:$(port)"
+    close(sock)
+    port_int = Int(port)
+    server = HTTP.serve!(handler, "127.0.0.1", port_int; reuseaddr = true)
+    base_url = "http://127.0.0.1:$(port_int)"
     try
         return f(base_url)
     finally
